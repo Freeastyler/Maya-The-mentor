@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI",
+  "description": "An interactive, gamified, and AI-powered career preparation platform that guides you step-by-step from career discovery to securing your dream offer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
